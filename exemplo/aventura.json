@@ -1,0 +1,102 @@
+{
+  "aventuras": [
+    {
+      "nome": "Trilha do Pico Fictício",
+      "modalidade": "trilha",
+      "data": "2026-12-20",
+      "local": "Serra fictícia (exemplo)",
+      "participantes": 4,
+      "checklist_marcados": [
+        "agua",
+        "comida",
+        "primeiros_socorros",
+        "mapa_offline",
+        "roupa_chuva",
+        "calcado"
+      ]
+    },
+    {
+      "nome": "Escalada esportiva fictícia",
+      "modalidade": "escalada",
+      "data": "2026-12-27",
+      "local": "Parede fictícia (exemplo)",
+      "participantes": 2,
+      "checklist_marcados": [
+        "capacete",
+        "cadeirinha",
+        "mosquetoes",
+        "corda",
+        "freio",
+        "sapatilha",
+        "acompanhamento"
+      ]
+    },
+    {
+      "nome": "Rafting no Rio Fictício",
+      "modalidade": "rafting",
+      "data": "2027-01-10",
+      "local": "Rio fictício (exemplo)",
+      "participantes": 6,
+      "checklist_marcados": [
+        "colete",
+        "capacete",
+        "remo",
+        "acompanhamento"
+      ]
+    },
+    {
+      "nome": "Pedal de MTB fictício",
+      "modalidade": "mountain_bike",
+      "data": "2026-12-13",
+      "local": "Trilha fictícia (exemplo)",
+      "participantes": 3,
+      "checklist_marcados": [
+        "capacete",
+        "luvas",
+        "agua",
+        "camara_reserva",
+        "bomba",
+        "multichave",
+        "lanterna"
+      ]
+    }
+  ],
+  "equipamentos": [
+    {
+      "nome": "Corda de escalada (exemplo)",
+      "categoria": "escalada",
+      "ultima_revisao": "2026-06-15",
+      "intervalo_revisao_dias": 180
+    },
+    {
+      "nome": "Capacete de escalada (exemplo)",
+      "categoria": "escalada",
+      "ultima_revisao": "2026-09-20",
+      "intervalo_revisao_dias": 90
+    },
+    {
+      "nome": "Colete de rafting (exemplo)",
+      "categoria": "rafting",
+      "ultima_revisao": "2026-11-01",
+      "intervalo_revisao_dias": 180
+    },
+    {
+      "nome": "Mosquetões (exemplo)",
+      "categoria": "escalada",
+      "ultima_revisao": "2026-12-01",
+      "intervalo_revisao_dias": 90
+    },
+    {
+      "nome": "Lanterna de trilha (exemplo)",
+      "categoria": "trilha",
+      "ultima_revisao": "2026-08-10",
+      "intervalo_revisao_dias": 120
+    },
+    {
+      "nome": "Bike — revisão geral (exemplo)",
+      "categoria": "mountain_bike",
+      "ultima_revisao": "2026-10-15",
+      "intervalo_revisao_dias": 90
+    }
+  ]
+}
